@@ -65,13 +65,13 @@ As linguagens e o contrato da API serão publicados aqui com a primeira versão.
 | Primeira versão do SDK | Em preparação |
 | Pacotes em registro (NuGet, npm etc.) | Ainda não publicados |
 
-Quer ser avisado da primeira versão ou tem um caso de uso para o SDK? Abra uma [issue](https://github.com/thinwrok/gatetk_sdk/issues) ou escreva para [contato@thinwork.com.br](mailto:contato@thinwork.com.br?subject=gateTK%20SDK).
+Quer ser avisado da primeira versão ou tem um caso de uso para o SDK? Abra uma [issue](https://github.com/thinwork/gatetk_sdk/issues) ou escreva para [contato@thinwork.com.br](mailto:contato@thinwork.com.br?subject=gateTK%20SDK).
 
 ## Contribua
 
-Ideias de uso, casos reais e perguntas ajudam a desenhar o SDK. Antes de abrir um *pull request*, leia o [guia de contribuição](https://github.com/thinwrok/.github/blob/main/CONTRIBUTING.md). Vulnerabilidades seguem a [política de segurança](https://github.com/thinwrok/.github/blob/main/SECURITY.md), nunca por *issue* pública.
+Ideias de uso, casos reais e perguntas ajudam a desenhar o SDK. Antes de abrir um *pull request*, leia o [guia de contribuição](https://github.com/thinwork/.github/blob/main/CONTRIBUTING.md). Vulnerabilidades seguem a [política de segurança](https://github.com/thinwork/.github/blob/main/SECURITY.md), nunca por *issue* pública.
 
-Quem contribui aparece em [Contributors](https://github.com/thinwrok/gatetk_sdk/graphs/contributors).
+Quem contribui aparece em [Contributors](https://github.com/thinwork/gatetk_sdk/graphs/contributors).
 
 ## Licença
 
